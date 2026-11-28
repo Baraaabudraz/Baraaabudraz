@@ -27,8 +27,6 @@ I focus on writing clean, maintainable code, designing robust APIs, optimizing d
 ### Backend
 - PHP
 - Laravel
-- Node.js
-- Express.js
 - RESTful APIs
 - MVC Architecture
 - SOLID Principles
@@ -46,7 +44,6 @@ I focus on writing clean, maintainable code, designing robust APIs, optimizing d
 - PostgreSQL
 - SQL
 - Eloquent ORM
-- Sequelize ORM
 - Database Design & Optimization
 
 ### Tools & Practices
@@ -135,7 +132,7 @@ I enjoy working on:
 ## 🤝 Let's Connect
 
 - LinkedIn: https://linkedin.com/in/baraa-abudraz
-- Portfolio: https://uplancerps.com
+- Portfolio: https://baraa-abudraz.uplancerps.com
 - Email: abudrazbaraa@gmail.com
 
 ⭐ Feel free to explore my repositories and connect!
